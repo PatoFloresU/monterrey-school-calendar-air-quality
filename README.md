@@ -1,5 +1,14 @@
 # School Calendars and Morning Air Quality in the Monterrey Metropolitan Area
 
+## Findings at a glance
+
+Across 15 monitoring stations in metropolitan Monterrey, the ratio of early-morning to midmorning carbon monoxide concentrations was **4.6% higher on school-term days than during vacations** (95% CI, 1.5% to 7.7%). We compared two windows within each day using hourly observations from 2023–2025. Other morning traffic also varies with the school calendar, so these measurements cannot isolate the contribution of school trips.
+
+- [See the five pollutant estimates and confidence intervals](data_processed/graficos_metodos/01_did_franjas_efectos.png)
+- [Inspect the executed Python notebook for the primary comparison](Models/05_did_franjas.ipynb)
+- [Explore the station-level results](data_processed/estaciones_fisicas/gap_did_por_estacion_fisica.csv)
+- [Get authorized data from SIMA](#data) and [reproduce the analysis](#how-to-run).
+
 Analysis code and results for the article *School Calendars and Morning Air Quality in Monterrey, Mexico: A Within-Day Analysis of the School-Arrival Window* (Flores Uribe, Gómez Muñoz and Ruiz Hernández, ACESD 2026). The revised submission corresponds to **v1.0.1**, which corrects two secondary inference procedures and provides English notebook documentation. The original submission remains available as **v1.0.0**.
 
 Summary
